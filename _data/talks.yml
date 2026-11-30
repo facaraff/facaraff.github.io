@@ -1,13 +1,13 @@
 # Talks, newest first. To link slides: put the PDF in assets/pdf/talks/ and set slides: to its file name.
-  -title: Invited lecturer (continuous optimisation, structural bias, box-constraint handling, replicability)
+- title: Invited lecturer (continuous optimisation, structural bias, box-constraint handling and replicability)
   event: DataSLO Summer School 2025
   place: Norcia, Italy
   date: 2025
   slides: DataSLO.pdf
-  -title: Optimising on a Shoestring
-  event: Guest Talk for CSCM072 MSc students
-  place: Swansea University, Swansea, UK
-  date: 2024
+- title: Optimising on a Shoestring
+  event: Guest talk for MSc AI and Data Science / Advanced Computer Science students
+  place: Swansea University, UK
+  date: 2024 (delivered anually)
   slides: Optimising-on-a-Shoestring.pdf
 - title: Structural Bias in optimization algorithms (tutorial)
   event: ECTA 2023
