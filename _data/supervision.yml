@@ -32,6 +32,11 @@
   role: first
   status: current
   institution: Swansea University, UK
+- name: Pranjal Jain
+  level: PhD
+  role: first
+  status: current
+  institution: Swansea University, UK
 - name: Ryan Brunton
   level: MSc by Research
   role: first
@@ -47,13 +52,12 @@
   role: second
   status: current
   institution: Swansea University, UK
-- name: Bakhtawar Barzan Abdalla
+- name: Mohsen Asghari Ilani
   level: PhD
-  role: first
+  role: second
   status: current
-  start: January 2027
   institution: Swansea University, UK
-- name: Pranjal Jain
+- name: Bakhtawar Barzan Abdalla
   level: PhD
   role: first
   status: current
